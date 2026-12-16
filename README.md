@@ -2,7 +2,7 @@
 
 # terraform-aws-snowflake-streaming-loader-ec2
 
-A Terraform module which deploys a Snowplow Snowflake Streaming Loader application on AWS running on top of EC2.  If you want to use a custom AMI for this deployment you will need to ensure it is based on top of Amazon Linux 2.
+A Terraform module which deploys a Snowplow Snowflake Streaming Loader application on AWS running on top of EC2.  If you want to use a custom AMI for this deployment you will need to ensure it is based on top of Amazon Linux 2023.
 
 ## Telemetry
 
