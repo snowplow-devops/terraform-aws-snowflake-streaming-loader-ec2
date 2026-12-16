@@ -25,14 +25,14 @@ The Snowflake Streaming Loader reads data from a Snowplow Enriched output stream
 ```hcl
 module "enriched_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "enriched-stream"
 }
 
 module "bad_1_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "bad-1-stream"
 }
